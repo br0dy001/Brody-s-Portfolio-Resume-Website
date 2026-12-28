@@ -1,136 +1,59 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Brody Milling</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Roboto+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Brody Milling — Finance student and banking professional.">
+<title>Brody Milling</title>
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-  <h1>Brody Milling</h1>
-
-  <p>
-    Finance student interested in technology, data, and financial systems.
-  </p>
-
-  <nav>
-    <a href="#about">About</a>
-    <a href="#projects">Projects</a>
-    <a href="#experience">Experience</a>
-    <a href="#skills">Skills</a>
-    <a href="#contact">Contact</a>
+<main class="wrap">
+<header>
+  <h1><a href="index.html">brody milling</a></h1>
+  <p class="subtitle">Finance · Banking</p>
+  <nav class="nav" aria-label="Main navigation">
+    <a href="index.html" aria-current="page">Main</a>
+    <a href="resume.html">Resume</a>
+    <a href="creative.html">Creative</a>
   </nav>
-
-
-  <section id="about">
-
-    <h2>About</h2>
-
-    <p>
-      I am a Finance student at Illinois State University and currently work
-      as a teller at Busey Bank.
-    </p>
-
-    <p>
-      I am interested in the intersection of finance and technology.
-      Outside of finance, I enjoy working with Linux, servers, networking,
-      data, and automation.
-    </p>
-
-  </section>
-
-
-  <section id="projects">
-
-    <h2>Projects</h2>
-
-    <h3>Linux Homelab</h3>
-
-    <p>
-      I built and maintain a Debian-based home server using Docker,
-      networking, VPN services, storage management, and other self-hosted
-      applications.
-    </p>
-
-
-    <h3>Banking Analytics Project</h3>
-
-    <p>
-      Currently learning SQL and working toward building a database project
-      using banking and financial data.
-    </p>
-
-
-    <h3>Excel and Power Query</h3>
-
-    <p>
-      Currently developing projects involving financial analysis,
-      data cleaning, and automated reporting in Excel.
-    </p>
-
-  </section>
-
-
-  <section id="experience">
-
-    <h2>Experience</h2>
-
-    <h3>Busey Bank</h3>
-
-    <p>Teller | 2024 - Present</p>
-
-
-    <h3>Illinois State University</h3>
-
-    <p>B.S. Finance | Expected Spring 2027</p>
-
-  </section>
-
-
-  <section id="skills">
-
-    <h2>Skills</h2>
-
-    <p>
-      Excel, Power Query, SQL, Linux, Docker, Networking, Git, GitHub
-    </p>
-
-  </section>
-
-
-  <section id="contact">
-
-    <h2>Contact</h2>
-
-    <p>
-      <a href="https://www.linkedin.com/in/brodymilling/">LinkedIn</a>
-    </p>
-
-    <p>
-      <a href="https://github.com/br0dy001">GitHub</a>
-    </p>
-
-    <p>
-      <a href="mailto:brodymilling@gmail.com">Email</a>
-    </p>
-
-  </section>
-
-
-  <footer>
-
-    <p>© 2026 Brody Milling</p>
-
-  </footer>
-
+</header>
+<section class="box" aria-labelledby="about">
+  <div class="hd"><h2 id="about">About</h2></div>
+  <div class="bd about">
+    <p>I'm Brody, a finance student at Illinois State University and a bank teller at Busey Bank.</p>
+    <p>My interests include financial markets, investment analysis, and corporate finance.</p>
+    <p class="small muted">Based in Normal, Illinois · B.S. Finance, expected May 2027</p>
+  </div>
+</section>
+<section class="box" aria-labelledby="index">
+  <div class="hd"><h2 id="index">Links</h2></div>
+  <div class="bd cols two">
+    <div class="cat">
+      <h3>Professional</h3>
+      <ul>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="resume.html#experience">Work experience</a></li>
+        <li><a href="https://www.linkedin.com/in/brodymilling/">LinkedIn</a></li>
+      </ul>
+    </div>
+    <div class="cat">
+      <h3>Education &amp; skills</h3>
+      <ul>
+        <li><a href="resume.html#education">Education</a></li>
+        <li><a href="resume.html#skills">Technical &amp; financial skills</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section class="box" aria-labelledby="services">
+  <div class="hd"><h2 id="services">Private services</h2><a href="access.html">Access information</a></div>
+  <div class="bd cols two">
+    <div class="cat"><h3><a href="access.html#media">Media</a></h3><p>For invited family and friends.</p></div>
+    <div class="cat"><h3><a href="access.html#admin">Admin startpage</a></h3><p>Private dashboard and server tools.</p></div>
+  </div>
+</section>
+<footer><span>brodymilling.com</span><span class="sep">·</span><a href="https://www.linkedin.com/in/brodymilling/">Contact</a><span class="sep">·</span><a href="resume.html">Resume</a></footer>
+</main>
 </body>
-
 </html>
